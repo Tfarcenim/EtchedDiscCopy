@@ -30,14 +30,14 @@ public class DiscCopyRecipe extends CustomRecipe {
         for(int j = 0; j < input.size(); ++j) {
             ItemStack itemstack1 = input.getItem(j);
             if (!itemstack1.isEmpty()) {
-                if (itemstack1.is(Items.WRITTEN_BOOK)) {
+                if (itemstack1.is(Items.WRITTEN_BOOK)) {//the item to be copied
                     if (!itemstack.isEmpty()) {
                         return false;
                     }
 
                     itemstack = itemstack1;
                 } else {
-                    if (!itemstack1.is(Items.WRITABLE_BOOK)) {
+                    if (!itemstack1.is(Items.WRITABLE_BOOK)) {//the blank item
                         return false;
                     }
 
