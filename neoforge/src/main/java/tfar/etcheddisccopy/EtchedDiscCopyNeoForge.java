@@ -19,14 +19,13 @@ public class EtchedDiscCopyNeoForge {
 
         // Use NeoForge to bootstrap the Common mod.
         EtchedDiscCopy.init();
-
     }
 
     void register(RegisterEvent event) {
-        if (event.getRegistry() == BuiltInRegistries.RECIPE_SERIALIZER) {
-            Registry.register(BuiltInRegistries.RECIPE_SERIALIZER,
-                    ResourceLocation.fromNamespaceAndPath(EtchedDiscCopy.MOD_ID,"crafting_special_disccloning"),
-                    DiscCopyRecipe.SERIALIZER);
+        if (event.getRegistry() == BuiltInRegistries.DATA_COMPONENT_TYPE) {
+            Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE,
+                    ResourceLocation.fromNamespaceAndPath(EtchedDiscCopy.MOD_ID,"generation"),
+                    RegistryItems.GENERATION);
         }
     }
 }
